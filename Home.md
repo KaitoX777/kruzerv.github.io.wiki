@@ -7,7 +7,7 @@ Welcome to the kruzerv.github.io wiki!
 <body>
     <header>
         <h1>Kruzer von Lohangram</h1>
-        <img srcset="KruzerVL.jpg" src="KruzerVL.jpg" alt="KruzerVL.jpg"><hi>ilustrasi fanart pertama<h1>
+        <img srcset=![Kruzer Vl](https://pin.it/2tOBOuL)<hi>ilustrasi fanart pertama<h1>
         <p>Pemuda berusia 19 tahun yang berbakat dari ketidaksengajaan.</p>
     </header>
 
